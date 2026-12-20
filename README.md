@@ -10,6 +10,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
@@ -57,6 +58,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## Sorting
