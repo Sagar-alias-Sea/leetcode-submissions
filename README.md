@@ -37,6 +37,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -57,8 +58,10 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sagar-alias-Sea/leetcode-submissions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
